@@ -1,0 +1,196 @@
+/* Pesos reducidos para LCP/Core Web Vitals: 300 (hero), 400, 600, 700 (display=swap) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Rodial S.A. Industrial Design System
+   Colors: #6CA6E6 (azul), #B4B0B1 (gris)
+   All colors in HSL format
+*/
+
+@layer base {
+  :root {
+    /* Azul Rodial - Primary Brand Color #6CA6E6 */
+    --rodial-blue: 212 70% 66%;
+    --rodial-blue-dark: 212 70% 56%;
+    --rodial-blue-light: 212 70% 76%;
+    
+    /* Gris Rodial #B4B0B1 */
+    --rodial-gray: 340 2% 70%;
+    --rodial-gray-dark: 340 2% 60%;
+    --rodial-gray-light: 340 2% 80%;
+
+    --background: 0 0% 100%;
+    --foreground: 220 20% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 20%;
+
+    --primary: 212 70% 66%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 10% 97%;
+    --secondary-foreground: 220 20% 20%;
+
+    --muted: 220 10% 94%;
+    --muted-foreground: 220 10% 45%;
+
+    --accent: 212 70% 66%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 10% 90%;
+    --input: 220 10% 90%;
+    --ring: 212 70% 66%;
+
+    --radius: 0.75rem;
+
+    /* Premium Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(212 70% 56%) 0%, hsl(212 70% 66%) 100%);
+    --gradient-cta: linear-gradient(135deg, hsl(212 70% 66%) 0%, hsl(212 70% 56%) 100%);
+    --gradient-dark-overlay: linear-gradient(180deg, hsla(212, 70%, 12%, 0.92) 0%, hsla(212, 70%, 8%, 0.85) 100%);
+    --gradient-section: linear-gradient(180deg, hsla(220, 10%, 97%, 1) 0%, hsla(220, 10%, 94%, 1) 100%);
+
+    /* Premium Shadows - Soft, modern */
+    --shadow-subtle: 0 1px 2px hsla(220, 20%, 20%, 0.04);
+    --shadow-card: 0 4px 24px -6px hsla(220, 20%, 20%, 0.08), 0 2px 8px -4px hsla(220, 20%, 20%, 0.06);
+    --shadow-card-hover: 0 12px 40px -8px hsla(212, 70%, 50%, 0.18), 0 4px 12px -4px hsla(220, 20%, 20%, 0.08);
+    --shadow-cta: 0 8px 24px -6px hsla(212, 70%, 50%, 0.35);
+    --shadow-cta-hover: 0 12px 32px -4px hsla(212, 70%, 50%, 0.45);
+    --shadow-input-focus: 0 0 0 4px hsla(212, 70%, 66%, 0.15);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer components {
+  .industrial-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Premium spacing - más respiro entre secciones */
+  .section-padding {
+    @apply py-20 md:py-28 lg:py-36;
+  }
+
+  /* Typography - jerarquía refinada */
+  .heading-display {
+    @apply text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-black tracking-tight leading-[1.1];
+    letter-spacing: -0.02em;
+  }
+
+  .heading-section {
+    @apply text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.15];
+    letter-spacing: -0.015em;
+  }
+
+  .text-industrial {
+    @apply text-lg md:text-xl text-muted-foreground leading-relaxed;
+    line-height: 1.75;
+  }
+
+  /* Premium Card - sombras suaves, bordes redondeados grandes */
+  .card-industrial {
+    @apply bg-card rounded-2xl border border-border/60 p-6 md:p-8;
+    box-shadow: var(--shadow-card);
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .card-industrial:hover {
+    box-shadow: var(--shadow-card-hover);
+    transform: translateY(-6px);
+    border-color: hsl(var(--rodial-blue) / 0.4);
+  }
+
+  /* Stat numbers - gradient text más impactante */
+  .stat-number {
+    @apply text-5xl md:text-6xl lg:text-7xl font-black;
+    background: var(--gradient-cta);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: -0.03em;
+  }
+
+  /* Premium Input Focus States */
+  .input-premium {
+    @apply transition-all duration-300 border-2 border-border/50 rounded-xl;
+  }
+
+  .input-premium:focus {
+    @apply border-[#6CA6E6] outline-none;
+    box-shadow: var(--shadow-input-focus);
+  }
+
+  /* Premium Badge - etiquetas técnicas */
+  .badge-tech {
+    @apply inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg;
+    @apply bg-gradient-to-r from-[#6CA6E6]/15 to-[#6CA6E6]/10 text-[#6CA6E6];
+    @apply border border-[#6CA6E6]/20 backdrop-blur-sm;
+    @apply transition-all duration-300;
+  }
+
+  .badge-tech:hover {
+    @apply from-[#6CA6E6]/25 to-[#6CA6E6]/20 border-[#6CA6E6]/40;
+  }
+
+  /* Section label - subtítulos premium */
+  .section-label {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold uppercase tracking-widest;
+    @apply bg-[#6CA6E6]/10 text-[#6CA6E6] border border-[#6CA6E6]/20;
+  }
+}
+
+@layer utilities {
+  .bg-petroleum {
+    background-color: hsl(var(--rodial-blue));
+  }
+
+  .bg-petroleum-light {
+    background-color: hsl(var(--rodial-blue-light));
+  }
+
+  .text-petroleum {
+    color: hsl(var(--rodial-blue));
+  }
+
+  .bg-industrial-orange {
+    background-color: hsl(var(--rodial-blue));
+  }
+
+  .text-industrial-orange {
+    color: hsl(var(--rodial-blue));
+  }
+
+  .text-industrial-orange-hover {
+    color: hsl(var(--rodial-blue-dark));
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-overlay {
+    background: var(--gradient-dark-overlay);
+  }
+}
