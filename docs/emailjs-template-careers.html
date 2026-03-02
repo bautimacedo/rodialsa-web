@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<body style="margin: 0; padding: 0; background-color: #F5F5F5; font-family: Arial, sans-serif;">
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="padding: 40px 10px;">
+    <tr>
+      <td align="center">
+        <table border="0" cellpadding="0" cellspacing="0" width="600" style="background-color: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border: 1px solid #E5E5E5;">
+          <tr><td style="background-color: #6CA6E6; height: 8px;"></td></tr>
+
+          <tr>
+            <td align="center" style="padding: 35px 40px 25px 40px;">
+              <h1 style="color: #1e293b; margin: 0; font-size: 20px; letter-spacing: 1px; text-transform: uppercase;">Nueva <span style="color: #6CA6E6;">Postulación</span></h1>
+              <p style="color: #64748b; font-size: 14px; margin-top: 8px;">Postulante interesado en unirse al equipo de Rodial S.A.</p>
+            </td>
+          </tr>
+
+          <tr>
+            <td style="padding: 30px 40px;">
+              <table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 30px;">
+                <tr>
+                  <td style="padding-bottom: 12px; color: #1e293b;"><strong>Nombre:</strong> {{user_name}}</td>
+                </tr>
+                <tr>
+                  <td style="padding-bottom: 12px; color: #1e293b;"><strong>Teléfono:</strong> {{user_phone}}</td>
+                </tr>
+                <tr>
+                  <td style="color: #1e293b;"><strong>Email:</strong> <a href="mailto:{{user_email}}" style="color: #6CA6E6; text-decoration: none;">{{user_email}}</a></td>
+                </tr>
+              </table>
+
+              <!-- Mensaje / capacidades (opcional) -->
+              <div style="background-color: #F8FAFC; border-radius: 8px; padding: 20px; border: 1px solid #F1F5F9; margin-bottom: 25px;">
+                <p style="margin: 0 0 10px 0; font-size: 12px; color: #64748b; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">Mensaje / Capacidades:</p>
+                <p style="margin: 0; font-size: 14px; color: #1e293b; line-height: 1.5; white-space: pre-wrap;">{{message}}</p>
+              </div>
+
+              <div style="border-top: 2px dashed #F1F5F9; padding-top: 25px; text-align: center;">
+                <p style="font-size: 14px; color: #1e293b; margin-bottom: 20px;">El currículum vitae ha sido cargado exitosamente en la nube:</p>
+                <a href="{{cv_url}}" target="_blank" style="background-color: #6CA6E6; color: #ffffff; padding: 14px 25px; text-decoration: none; border-radius: 6px; font-weight: bold; display: inline-block; font-size: 14px; box-shadow: 0 4px 6px rgba(108, 166, 230, 0.2);">
+                  📄 VER CURRÍCULUM VITAE
+                </a>
+                <p style="font-size: 11px; color: #94a3b8; margin-top: 15px;">(Haz clic en el botón para abrir el PDF en una nueva pestaña)</p>
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <td style="background-color: #1e293b; padding: 25px; text-align: center;">
+              <p style="margin: 0; color: #ffffff; font-size: 12px; font-weight: 700; letter-spacing: 1px;">PORTAL DE EMPLEO - RODIAL S.A.</p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

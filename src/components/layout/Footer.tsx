@@ -12,7 +12,7 @@ const footerLinks = {
     { name: "Sobre Nosotros", href: "#nosotros" },
     { name: "Nuestra Flota", href: "#flota" },
     { name: "Contacto", href: "#contacto" },
-    { name: "Trabaje con Nosotros", href: "#contacto" },
+    { name: "Trabajá con nosotros", href: "#empleos" },
   ],
 };
 

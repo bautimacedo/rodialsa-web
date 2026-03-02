@@ -30,9 +30,9 @@ Los formularios usan EmailJS (clave pública) y Cloudinary desde el cliente. Hay
 Escaneo de Malware: La subida de CVs a Cloudinary está integrada con el motor de Perception Point.
 
 
-**Logica de Vacantes**
-Archivo de Datos: Los puestos se editan en `src/data/vacantes.ts`.
-Estado Sin Búsquedas: Si la empresa no tiene vacantes activas, dejar el array LISTA_VACANTES vacio ([]) porque el componente está programado para detectar el array vacio y mostrar automáticamente el mensaje: "No hay vacantes disponibles por el momento".
+**Postulación genérica (“Trabajá con nosotros”)**
+
+La sección “¿Querés trabajar con nosotros?” permite que cualquier persona envíe su CV y un mensaje con sus capacidades o área de interés. No hay listado de puestos que mantener: el formulario es único y recibe postulaciones espontáneas. Los datos se envían por EmailJS y el CV se sube a Cloudinary (PDF, validación y Perception Point).
 
 
 # Seguridad de Formularios
